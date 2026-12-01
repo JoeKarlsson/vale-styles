@@ -1,5 +1,5 @@
-# Filler words that add weight but not meaning. write-good.Weasel catches 'very',
-# 'quite', and 'extremely' — this rule covers the rest from STYLE_GUIDE.md.
+# Filler words that add weight but not meaning, from joekarlsson.com's STYLE_GUIDE.md.
+# write-good.Weasel catches 'very', 'quite' and 'extremely', so they aren't listed here.
 extends: existence
 message: "Filler word: '%s'. Delete it."
 level: error
